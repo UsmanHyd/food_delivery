@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1001189415565",
+    "project_id": "farooqfood-578a5",
+    "storage_bucket": "farooqfood-578a5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1001189415565:android:5d397d1c1c64d317b220c4",
+        "android_client_info": {
+          "package_name": "com.example.food_delivery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmoV8jkuSIJ3ag5p6ZrgUOy-fVQZUE_Ow"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
